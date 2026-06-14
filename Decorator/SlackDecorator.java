@@ -1,3 +1,5 @@
+package decorator;
+
 public class SlackDecorator extends NotifierDecorator {
     public SlackDecorator(Notifier wrappee) {
         super(wrappee);

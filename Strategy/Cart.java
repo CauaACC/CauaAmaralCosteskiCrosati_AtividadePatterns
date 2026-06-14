@@ -1,3 +1,5 @@
+package strategy;
+
 public class Cart {
     private double subtotal;
     private DiscountStrategy strategy;

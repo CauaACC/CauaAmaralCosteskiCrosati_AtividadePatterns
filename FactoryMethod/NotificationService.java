@@ -1,3 +1,5 @@
+package factorymethod;
+
 public class NotificationService {
     private final NotificationFactory factory;
 

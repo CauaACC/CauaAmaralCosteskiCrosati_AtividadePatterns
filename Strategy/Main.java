@@ -1,3 +1,5 @@
+package strategy;
+
 public class Main {
     public static void main(String[] args) {
         Cart cart = new Cart(200, new NoDiscount());

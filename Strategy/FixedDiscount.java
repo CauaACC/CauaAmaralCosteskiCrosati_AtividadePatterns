@@ -1,3 +1,5 @@
+package strategy;
+
 public class FixedDiscount implements DiscountStrategy {
     private final double amount;
 

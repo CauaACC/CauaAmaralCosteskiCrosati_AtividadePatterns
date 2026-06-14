@@ -1,3 +1,5 @@
+package strategy;
+
 public class PercentageDiscount implements DiscountStrategy {
     private final double percent;
 
